@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>E-Commerce Checkout Page</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f8;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    width: 90%;
+    max-width: 900px;
+    margin: 40px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+h1 {
+    text-align: center;
+    color: #1f4e79;
+}
+
+.student {
+    background: #eaf2ff;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 25px;
+}
+
+.checkout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+
+.box {
+    border: 1px solid #ddd;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+input, select {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.product {
+    display: flex;
+    justify-content: space-between;
+    margin: 15px 0;
+}
+
+.total {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    background: #1f4e79;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+@media(max-width:700px){
+    .checkout {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Online Store Checkout</h1>
+
+<div class="student">
+<h3>Student Details</h3>
+<p><b>Name:</b> Gladys Braidolor Ebiere</p>
+<p><b>Matric Number:</b> FOC/24/010064</p>
+</div>
+
+<div class="checkout">
+
+<div class="box">
+<h2>Order Summary</h2>
+
+<div class="product">
+<span>School Bag</span>
+<span>₦15,000</span>
+</div>
+
+<div class="product">
+<span>Notebook</span>
+<span>₦5,000</span>
+</div>
+
+<div class="product">
+<span>Pen Set</span>
+<span>₦2,000</span>
+</div>
+
+<hr>
+
+<p class="total">Total: ₦22,000</p>
+</div>
+
+
+<div class="box">
+<h2>Payment Details</h2>
+
+<form>
+
+<label>Full Name</label>
+<input type="text" placeholder="Enter name">
+
+<label>Email Address</label>
+<input type="email" placeholder="Enter email">
+
+<label>Delivery Address</label>
+<input type="text" placeholder="Enter address">
+
+<label>Payment Method</label>
+<select>
+<option>Credit Card</option>
+<option>Bank Transfer</option>
+<option>Cash on Delivery</option>
+</select>
+
+<label>Card Number</label>
+<input type="text" placeholder="XXXX XXXX XXXX">
+
+<button type="submit">Complete Purchase</button>
+
+</form>
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>
